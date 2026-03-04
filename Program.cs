@@ -58,6 +58,9 @@ namespace _18
                         break;
                         case 3: Console.WriteLine(" SALIENDO....");
                         break;
+                        case 4:
+                    default:  Console.WriteLine(" opcion invalida");
+                        break;
 
                 }
 
